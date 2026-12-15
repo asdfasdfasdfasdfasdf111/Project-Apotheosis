@@ -9,6 +9,7 @@ on:
       - 'harness/**'
       - 'port/**'
       - 'wk-winuwp.patch'
+  workflow_dispatch:
 
 permissions:
   contents: read
