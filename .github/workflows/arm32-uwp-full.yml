@@ -1,4 +1,5 @@
 name: Full ARM32 UWP AppX
+# Fork runs: enable Actions in the fork's Actions tab first, then push to this branch.
 
 on:
   push:
